@@ -1,0 +1,8 @@
+{
+  // Amplify Gen 3 configuration
+  // https://docs.aws.amazon.com/amplify/latest/userguide/amplify-jsonc.html
+  "deploy": {
+    "output_directory": "dist"
+  },
+  "spa_fallback": "/index.html"
+}
